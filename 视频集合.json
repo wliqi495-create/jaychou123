@@ -4203,6 +4203,75 @@
     "_js": "多站合集.js",
     "_note": "已去掉6chua，改用 HJAVP/JJJ/MEGA 中文版。newasiantube 当前403不可用。分类为绝对URL跨站；完整五站请用多站合集.js"
   },
+ {
+    "name": "📺花千骨AV",
+    "api": "https://ekdr5.hqgav11.lat",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13; SM-S9080) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+      "Referer": "https://ekdr5.hqgav11.lat/",
+      "Accept-Language": "zh-CN,zh;q=0.9"
+    },
+    "categories": [
+      {
+        "name": "国产自拍",
+        "url": "/channel/j2kccf/{{page}}",
+        "url2": "/channel/j2kccf"
+      },
+      {
+        "name": "AI短剧",
+        "url": "/channel/195e9uu/{{page}}",
+        "url2": "/channel/195e9uu"
+      },
+      {
+        "name": "日本无码",
+        "url": "/channel/nm349n/{{page}}",
+        "url2": "/channel/nm349n"
+      },
+      {
+        "name": "欧美",
+        "url": "/channel/1qja874/{{page}}",
+        "url2": "/channel/1qja874"
+      },
+      {
+        "name": "主播",
+        "url": "/channel/14zz2lx/{{page}}",
+        "url2": "/channel/14zz2lx"
+      }
+    ],
+    "list": {
+      "list": "a.card[href*='/shipin/']",
+      "name": "title||img@alt||.tt@text",
+      "tips": ".tag@text",
+      "coverUrl": "img@src||img@data-src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/ss?q={{key}}",
+      "list": "a.card[href*='/shipin/']",
+      "name": "title||img@alt||.tt@text",
+      "coverUrl": "img@src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "body@js:function getPlay(html){var r=[],m=html.match(/data-src=\\\"(https?:\\/\\/[^\\\"]+\\.m3u8[^\\\"]*)\\\"/);if(m)r.push({name:'正片',url:m[1]});if(!r.length){m=html.match(/(https?:\\/\\/[^\\\"'\\s<>]+\\.m3u8[^\\\"'\\s<>]*)/);if(m)r.push({name:'正片',url:m[1]});}return r.length?JSON.stringify(r):'[]';}getPlay(__result);",
+      "name": "$.name",
+      "url": "$.url"
+    },
+    "toc": {
+      "list": ".ep-list a",
+      "name": "text",
+      "url": "href"
+    },
+    "_js": "花千骨AV.js",
+    "_note": "域名可能轮换；列表用 a.card；播放取 video data-src / m3u8"
+  },
+
   {
     "name": "📺汤头条",
     "api": "https://cyb.ttt5.best",
