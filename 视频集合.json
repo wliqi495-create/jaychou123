@@ -4461,6 +4461,259 @@
     },
     "_note": "备用域名 www.zukong8.com；分块代理完整能力见 zu45.js"
   },
+ {
+    "name": "📺全能短剧",
+    "api": "https://www.semtong.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.semtong.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9"
+    },
+    "categories": [
+      {
+        "name": "重生",
+        "url": "/quanneng/1_{{page}}.html",
+        "url2": "/quanneng/1.html"
+      },
+      {
+        "name": "穿越",
+        "url": "/quanneng/2_{{page}}.html",
+        "url2": "/quanneng/2.html"
+      },
+      {
+        "name": "爽剧",
+        "url": "/quanneng/3_{{page}}.html",
+        "url2": "/quanneng/3.html"
+      },
+      {
+        "name": "言情",
+        "url": "/quanneng/4_{{page}}.html",
+        "url2": "/quanneng/4.html"
+      },
+      {
+        "name": "都市",
+        "url": "/quanneng/5_{{page}}.html",
+        "url2": "/quanneng/5.html"
+      },
+      {
+        "name": "古装",
+        "url": "/quanneng/6_{{page}}.html",
+        "url2": "/quanneng/6.html"
+      },
+      {
+        "name": "悬疑",
+        "url": "/quanneng/7_{{page}}.html",
+        "url2": "/quanneng/7.html"
+      },
+      {
+        "name": "剧情",
+        "url": "/quanneng/8_{{page}}.html",
+        "url2": "/quanneng/8.html"
+      }
+    ],
+    "list": {
+      "list": "li.fed-list-item, a.fed-list-pics[href*='/duanju/']",
+      "name": "title||a@title||img@alt||text",
+      "tips": ".fed-list-remarks@text",
+      "coverUrl": "data-original||img@src||src",
+      "detailUrl": "a@href||href"
+    },
+    "search": {
+      "url": "/search.php?searchword={{key}}",
+      "list": "li.fed-list-item, a.fed-list-pics[href*='/duanju/']",
+      "name": "title||a@title||text",
+      "tips": ".fed-list-remarks@text",
+      "coverUrl": "data-original||img@src",
+      "detailUrl": "a@href||href"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "a[href*='/play/'], .fed-play-list a, .fed-tabs-list a",
+      "name": "text||title",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a[href*='/play/'], .fed-play-list a",
+      "name": "text||title",
+      "url": "href"
+    },
+    "_note": "海洋CMS。播放页优先 var now，完整版见全能短剧.js"
+  },
+ {
+    "name": "📺短剧巴士",
+    "api": "https://www.duanju84.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.duanju84.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "短剧",
+        "url": "/show/27--------{{page}}---.html",
+        "url2": "/list/27.html"
+      },
+      {
+        "name": "男频爽剧",
+        "url": "/label/boy/page/{{page}}.html",
+        "url2": "/label/boy.html"
+      },
+      {
+        "name": "女频爽剧",
+        "url": "/label/girl/page/{{page}}.html",
+        "url2": "/label/girl.html"
+      },
+      {
+        "name": "热门推荐",
+        "url": "/label/hot/page/{{page}}.html",
+        "url2": "/label/hot.html"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/duanju/']",
+      "name": "title||img@alt||.txt-ov@text||text",
+      "tips": ".pic-text@text||.txt-ov@text",
+      "coverUrl": "data-original||data-src||img@src||src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/search/{{key}}----------1---.html",
+      "list": "a[href*='/duanju/']",
+      "name": "title||img@alt||text",
+      "tips": ".pic-text@text",
+      "coverUrl": "data-original||img@src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||.detail-title@text||title@text"
+    },
+    "play": {
+      "list": "a[href*='/djplay/'], .video_list a, .module-play-list a",
+      "name": "text||title",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a[href*='/djplay/'], .video_list a",
+      "name": "text||title",
+      "url": "href"
+    },
+    "_note": "规则简化版，完整多线路+筛选见短剧巴士.js"
+  },
+{
+    "name": "📺55短剧",
+    "api": "https://www.duanju55.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://www.duanju55.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "短剧",
+        "url": "/index.php/vod/type/id/1.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/1.html"
+      },
+      {
+        "name": "男频",
+        "url": "/index.php/vod/show/class/%E7%94%B7%E9%A2%91/id/1.html?page={{page}}",
+        "url2": "/index.php/vod/show/class/%E7%94%B7%E9%A2%91/id/1.html"
+      },
+      {
+        "name": "女频",
+        "url": "/index.php/vod/show/class/%E5%A5%B3%E9%A2%91/id/1.html?page={{page}}",
+        "url2": "/index.php/vod/show/class/%E5%A5%B3%E9%A2%91/id/1.html"
+      },
+      {
+        "name": "都市",
+        "url": "/index.php/vod/show/class/%E9%83%BD%E5%B8%82/id/1.html?page={{page}}",
+        "url2": "/index.php/vod/show/class/%E9%83%BD%E5%B8%82/id/1.html"
+      },
+      {
+        "name": "虐渣",
+        "url": "/index.php/vod/show/class/%E8%99%90%E6%B8%A3/id/1.html?page={{page}}",
+        "url2": "/index.php/vod/show/class/%E8%99%90%E6%B8%A3/id/1.html"
+      },
+      {
+        "name": "励志",
+        "url": "/index.php/vod/show/class/%E5%8A%B1%E5%BF%97/id/1.html?page={{page}}",
+        "url2": "/index.php/vod/show/class/%E5%8A%B1%E5%BF%97/id/1.html"
+      },
+      {
+        "name": "逆袭",
+        "url": "/index.php/vod/show/class/%E9%80%86%E8%A2%AD/id/1.html?page={{page}}",
+        "url2": "/index.php/vod/show/class/%E9%80%86%E8%A2%AD/id/1.html"
+      },
+      {
+        "name": "古风",
+        "url": "/index.php/vod/show/class/%E5%8F%A4%E9%A3%8E/id/1.html?page={{page}}",
+        "url2": "/index.php/vod/show/class/%E5%8F%A4%E9%A3%8E/id/1.html"
+      },
+      {
+        "name": "复仇",
+        "url": "/index.php/vod/show/class/%E5%A4%8D%E4%BB%87/id/1.html?page={{page}}",
+        "url2": "/index.php/vod/show/class/%E5%A4%8D%E4%BB%87/id/1.html"
+      },
+      {
+        "name": "家庭",
+        "url": "/index.php/vod/show/class/%E5%AE%B6%E5%BA%AD/id/1.html?page={{page}}",
+        "url2": "/index.php/vod/show/class/%E5%AE%B6%E5%BA%AD/id/1.html"
+      },
+      {
+        "name": "悬疑",
+        "url": "/index.php/vod/show/class/%E6%82%AC%E7%96%91/id/1.html?page={{page}}",
+        "url2": "/index.php/vod/show/class/%E6%82%AC%E7%96%91/id/1.html"
+      },
+      {
+        "name": "奇幻",
+        "url": "/index.php/vod/show/class/%E5%A5%87%E5%B9%BB/id/1.html?page={{page}}",
+        "url2": "/index.php/vod/show/class/%E5%A5%87%E5%B9%BB/id/1.html"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/vod/detail/id/'], .SecondList_bookName, .BrowseList_bookName, .TagBookList_bookName",
+      "name": "title||img@alt||span@text||text",
+      "tips": ".SecondList_totalChapterNum@text||.BrowseList_totalChapterNum@text||.TagBookList_totalChapterNum@text",
+      "coverUrl": "img@src||data-original||data-src||src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/index.php/vod/search/wd/{{key}}.html",
+      "list": "a[href*='/vod/detail/id/'], .TagBookList_bookName",
+      "name": "title||img@alt||text",
+      "tips": ".TagBookList_totalChapterNum@text",
+      "coverUrl": "img@src||data-original||src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "title@text||h1@text||.DramaDetail_bookCover@alt"
+    },
+    "play": {
+      "list": "a.pcDrama_catalogItem, a[href*='/vod/play/id/']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a.pcDrama_catalogItem, a[href*='/vod/play/id/']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "_note": "规则版。播放页 player_xxxx 直链更稳，完整版见原PY"
+  },
+
+
    {
     "name": "📺EPORNER",
     "api": "https://www.eporner.com",
