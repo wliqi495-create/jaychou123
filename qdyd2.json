@@ -1,67 +1,150 @@
 [
   {
-    "name": "📺豆瓣",
-    "api": "https://movie.douban.com/j/search_subjects?page_limit=30",
+    "name": "📺豆瓣剧集",
+    "api": "https://m.douban.com/rexxar/api/v2",
     "type": 2,
     "searchable": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+      "Referer": "https://m.douban.com/",
+      "Accept": "application/json, text/plain, */*",
+      "Accept-Language": "zh-CN,zh;q=0.9"
+    },
     "categories": [
       {
-        "name": "电视剧",
-        "url": "&type=tv&tag=热门&page_start={{page-1}}"
-      },
-      {
-        "name": "电影",
-        "url": "&type=movie&tag=热门&page_start={{page-1}}"
+        "name": "热门剧集",
+        "url": "/subject_collection/tv_hot/items?start=0&count=30"
       },
       {
         "name": "国产剧",
-        "url": "&type=tv&tag=国产剧&page_start={{page-1}}"
+        "url": "/subject_collection/tv_domestic/items?start=0&count=30"
       },
       {
         "name": "美剧",
-        "url": "&type=tv&tag=美剧&page_start={{page-1}}"
+        "url": "/subject_collection/tv_american/items?start=0&count=30"
       },
       {
         "name": "韩剧",
-        "url": "&type=tv&tag=韩剧&page_start={{page-1}}"
+        "url": "/subject_collection/tv_korean/items?start=0&count=30"
       },
       {
         "name": "日剧",
-        "url": "&type=tv&tag=日剧&page_start={{page-1}}"
-      },
+        "url": "/subject_collection/tv_japanese/items?start=0&count=30"
+      }
+    ],
+    "list": {
+      "list": "$.subject_collection_items",
+      "name": "$.title",
+      "tips": "$.card_subtitle",
+      "rate": "$.rating.value",
+      "doubanId": "$.id",
+      "coverUrl": "$.pic.normal",
+      "cover": "$.pic.normal",
+      "pic": "$.pic.normal",
+      "detailUrl": "https://movie.douban.com/subject/{{$.id}}/"
+    },
+    "detail": {
+      "meta": "#info@html"
+    }
+  },
+  {
+    "name": "📺豆瓣电影",
+    "api": "https://movie.douban.com/j/search_subjects",
+    "type": 2,
+    "searchable": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://movie.douban.com/",
+      "Accept": "application/json, text/plain, */*",
+      "Accept-Language": "zh-CN,zh;q=0.9"
+    },
+    "categories": [
       {
-        "name": "纪录片",
-        "url": "&type=tv&tag=纪录片&page_start={{page-1}}"
+        "name": "热门",
+        "url": "?type=movie&tag=%E7%83%AD%E9%97%A8&sort=recommend&page_limit=30&page_start=0"
       },
       {
         "name": "豆瓣高分",
-        "url": "&type=movie&tag=豆瓣高分&page_start={{page-1}}"
+        "url": "?type=movie&tag=%E8%B1%86%E7%93%A3%E9%AB%98%E5%88%86&sort=recommend&page_limit=30&page_start=0"
       },
       {
         "name": "华语",
-        "url": "&type=movie&tag=华语&page_start={{page-1}}"
+        "url": "?type=movie&tag=%E5%8D%8E%E8%AF%AD&sort=recommend&page_limit=30&page_start=0"
       },
       {
         "name": "欧美",
-        "url": "&type=movie&tag=欧美&page_start={{page-1}}"
+        "url": "?type=movie&tag=%E6%AC%A7%E7%BE%8E&sort=recommend&page_limit=30&page_start=0"
       },
       {
         "name": "日本",
-        "url": "&type=movie&tag=日本&page_start={{page-1}}"
+        "url": "?type=movie&tag=%E6%97%A5%E6%9C%AC&sort=recommend&page_limit=30&page_start=0"
       },
       {
         "name": "韩国",
-        "url": "&type=movie&tag=韩国&page_start={{page-1}}"
+        "url": "?type=movie&tag=%E9%9F%A9%E5%9B%BD&sort=recommend&page_limit=30&page_start=0"
+      },
+      {
+        "name": "香港",
+        "url": "?type=movie&tag=%E9%A6%99%E6%B8%AF&sort=recommend&page_limit=30&page_start=0"
+      },
+      {
+        "name": "台湾",
+        "url": "?type=movie&tag=%E5%8F%B0%E6%B9%BE&sort=recommend&page_limit=30&page_start=0"
+      },
+      {
+        "name": "法国",
+        "url": "?type=movie&tag=%E6%B3%95%E5%9B%BD&sort=recommend&page_limit=30&page_start=0"
+      },
+      {
+        "name": "英国",
+        "url": "?type=movie&tag=%E8%8B%B1%E5%9B%BD&sort=recommend&page_limit=30&page_start=0"
+      },
+      {
+        "name": "剧情",
+        "url": "?type=movie&tag=%E5%89%A7%E6%83%85&sort=recommend&page_limit=30&page_start=0"
+      },
+      {
+        "name": "爱情",
+        "url": "?type=movie&tag=%E7%88%B1%E6%83%85&sort=recommend&page_limit=30&page_start=0"
+      },
+      {
+        "name": "动画",
+        "url": "?type=movie&tag=%E5%8A%A8%E7%94%BB&sort=recommend&page_limit=30&page_start=0"
+      },
+      {
+        "name": "悬疑",
+        "url": "?type=movie&tag=%E6%82%AC%E7%96%91&sort=recommend&page_limit=30&page_start=0"
+      },
+      {
+        "name": "恐怖",
+        "url": "?type=movie&tag=%E6%81%90%E6%80%96&sort=recommend&page_limit=30&page_start=0"
+      },
+      {
+        "name": "战争",
+        "url": "?type=movie&tag=%E6%88%98%E4%BA%89&sort=recommend&page_limit=30&page_start=0"
+      },
+      {
+        "name": "犯罪",
+        "url": "?type=movie&tag=%E7%8A%AF%E7%BD%AA&sort=recommend&page_limit=30&page_start=0"
+      },
+      {
+        "name": "情色",
+        "url": "?type=movie&tag=%E6%83%85%E8%89%B2&sort=recommend&page_limit=30&page_start=0"
+      },
+      {
+        "name": "同性",
+        "url": "?type=movie&tag=%E5%90%8C%E6%80%A7&sort=recommend&page_limit=30&page_start=0"
       }
     ],
     "list": {
       "list": "$.subjects",
       "name": "$.title",
-      "tips": "$.episodes_info",
+      "tips": "$.episodes_info||$.rate",
       "rate": "$.rate",
       "doubanId": "$.id",
-      "doubanUrl": "$.url",
       "coverUrl": "$.cover",
+      "cover": "$.cover",
+      "pic": "$.cover",
       "detailUrl": "$.url"
     },
     "detail": {
@@ -480,7 +563,7 @@
   },
   {
     "name": "📺精品",
-    "api": "https://www.jingpinx.com/api.php/provide/vod/?ac=list"
+    "api": "https://www.jingpinx.com/api.php/provide/vod/"
   },
   {
     "name": "📙猫眼看书",
