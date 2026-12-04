@@ -61,79 +61,111 @@
     "categories": [
       {
         "name": "热门",
-        "url": "?type=movie&tag=%E7%83%AD%E9%97%A8&sort=recommend&page_limit=30&page_start=0"
+        "url": "?type=movie&tag=%E7%83%AD%E9%97%A8&sort=rank&page_limit=30&page_start=0"
       },
       {
         "name": "豆瓣高分",
-        "url": "?type=movie&tag=%E8%B1%86%E7%93%A3%E9%AB%98%E5%88%86&sort=recommend&page_limit=30&page_start=0"
+        "url": "?type=movie&tag=%E8%B1%86%E7%93%A3%E9%AB%98%E5%88%86&sort=rank&page_limit=30&page_start=0"
       },
       {
         "name": "华语",
-        "url": "?type=movie&tag=%E5%8D%8E%E8%AF%AD&sort=recommend&page_limit=30&page_start=0"
+        "url": "?type=movie&tag=%E5%8D%8E%E8%AF%AD&sort=rank&page_limit=30&page_start=0"
       },
       {
         "name": "欧美",
-        "url": "?type=movie&tag=%E6%AC%A7%E7%BE%8E&sort=recommend&page_limit=30&page_start=0"
+        "url": "?type=movie&tag=%E6%AC%A7%E7%BE%8E&sort=rank&page_limit=30&page_start=0"
       },
       {
         "name": "日本",
-        "url": "?type=movie&tag=%E6%97%A5%E6%9C%AC&sort=recommend&page_limit=30&page_start=0"
+        "url": "?type=movie&tag=%E6%97%A5%E6%9C%AC&sort=rank&page_limit=30&page_start=0"
       },
       {
         "name": "韩国",
-        "url": "?type=movie&tag=%E9%9F%A9%E5%9B%BD&sort=recommend&page_limit=30&page_start=0"
+        "url": "?type=movie&tag=%E9%9F%A9%E5%9B%BD&sort=rank&page_limit=30&page_start=0"
       },
       {
         "name": "香港",
-        "url": "?type=movie&tag=%E9%A6%99%E6%B8%AF&sort=recommend&page_limit=30&page_start=0"
+        "url": "?type=movie&tag=%E9%A6%99%E6%B8%AF&sort=rank&page_limit=30&page_start=0"
       },
       {
         "name": "台湾",
-        "url": "?type=movie&tag=%E5%8F%B0%E6%B9%BE&sort=recommend&page_limit=30&page_start=0"
+        "url": "?type=movie&tag=%E5%8F%B0%E6%B9%BE&sort=rank&page_limit=30&page_start=0"
       },
       {
         "name": "法国",
-        "url": "?type=movie&tag=%E6%B3%95%E5%9B%BD&sort=recommend&page_limit=30&page_start=0"
+        "url": "?type=movie&tag=%E6%B3%95%E5%9B%BD&sort=rank&page_limit=30&page_start=0"
       },
       {
         "name": "英国",
-        "url": "?type=movie&tag=%E8%8B%B1%E5%9B%BD&sort=recommend&page_limit=30&page_start=0"
+        "url": "?type=movie&tag=%E8%8B%B1%E5%9B%BD&sort=rank&page_limit=30&page_start=0"
       },
       {
         "name": "剧情",
-        "url": "?type=movie&tag=%E5%89%A7%E6%83%85&sort=recommend&page_limit=30&page_start=0"
+        "url": "?type=movie&tag=%E5%89%A7%E6%83%85&sort=rank&page_limit=30&page_start=0"
       },
       {
         "name": "爱情",
-        "url": "?type=movie&tag=%E7%88%B1%E6%83%85&sort=recommend&page_limit=30&page_start=0"
+        "url": "?type=movie&tag=%E7%88%B1%E6%83%85&sort=rank&page_limit=30&page_start=0"
       },
       {
         "name": "动画",
-        "url": "?type=movie&tag=%E5%8A%A8%E7%94%BB&sort=recommend&page_limit=30&page_start=0"
+        "url": "?type=movie&tag=%E5%8A%A8%E7%94%BB&sort=rank&page_limit=30&page_start=0"
       },
       {
         "name": "悬疑",
-        "url": "?type=movie&tag=%E6%82%AC%E7%96%91&sort=recommend&page_limit=30&page_start=0"
+        "url": "?type=movie&tag=%E6%82%AC%E7%96%91&sort=rank&page_limit=30&page_start=0"
       },
       {
         "name": "恐怖",
-        "url": "?type=movie&tag=%E6%81%90%E6%80%96&sort=recommend&page_limit=30&page_start=0"
+        "url": "?type=movie&tag=%E6%81%90%E6%80%96&sort=rank&page_limit=30&page_start=0"
       },
       {
         "name": "战争",
-        "url": "?type=movie&tag=%E6%88%98%E4%BA%89&sort=recommend&page_limit=30&page_start=0"
+        "url": "?type=movie&tag=%E6%88%98%E4%BA%89&sort=rank&page_limit=30&page_start=0"
       },
       {
         "name": "犯罪",
-        "url": "?type=movie&tag=%E7%8A%AF%E7%BD%AA&sort=recommend&page_limit=30&page_start=0"
+        "url": "?type=movie&tag=%E7%8A%AF%E7%BD%AA&sort=rank&page_limit=30&page_start=0"
       },
       {
         "name": "情色",
-        "url": "?type=movie&tag=%E6%83%85%E8%89%B2&sort=recommend&page_limit=30&page_start=0"
+        "url": "?type=movie&tag=%E6%83%85%E8%89%B2&sort=rank&page_limit=30&page_start=0"
       },
       {
         "name": "同性",
-        "url": "?type=movie&tag=%E5%90%8C%E6%80%A7&sort=recommend&page_limit=30&page_start=0"
+        "url": "?type=movie&tag=%E5%90%8C%E6%80%A7&sort=rank&page_limit=30&page_start=0"
+      },
+      {
+        "name": "惊悚",
+        "url": "?type=movie&tag=%E6%83%8A%E6%82%9A&sort=rank&page_limit=30&page_start=0"
+      },
+      {
+        "name": "科幻",
+        "url": "?type=movie&tag=%E7%A7%91%E5%B9%BB&sort=rank&page_limit=30&page_start=0"
+      },
+      {
+        "name": "动作",
+        "url": "?type=movie&tag=%E5%8A%A8%E4%BD%9C&sort=rank&page_limit=30&page_start=0"
+      },
+      {
+        "name": "喜剧",
+        "url": "?type=movie&tag=%E5%96%9C%E5%89%A7&sort=rank&page_limit=30&page_start=0"
+      },
+      {
+        "name": "奇幻",
+        "url": "?type=movie&tag=%E5%A5%87%E5%B9%BB&sort=rank&page_limit=30&page_start=0"
+      },
+      {
+        "name": "冒险",
+        "url": "?type=movie&tag=%E5%86%92%E9%99%A9&sort=rank&page_limit=30&page_start=0"
+      },
+      {
+        "name": "纪录片",
+        "url": "?type=movie&tag=%E7%BA%AA%E5%BD%95%E7%89%87&sort=rank&page_limit=30&page_start=0"
+      },
+      {
+        "name": "武侠",
+        "url": "?type=movie&tag=%E6%AD%A6%E4%BE%A0&sort=rank&page_limit=30&page_start=0"
       }
     ],
     "list": {
