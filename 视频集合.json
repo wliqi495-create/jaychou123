@@ -4203,7 +4203,7 @@
     "_js": "多站合集.js",
     "_note": "已去掉6chua，改用 HJAVP/JJJ/MEGA 中文版。newasiantube 当前403不可用。分类为绝对URL跨站；完整五站请用多站合集.js"
   },
- {
+  {
     "name": "📺花千骨AV",
     "api": "https://ekdr5.hqgav11.lat",
     "type": 2,
@@ -4271,7 +4271,6 @@
     "_js": "花千骨AV.js",
     "_note": "域名可能轮换；列表用 a.card；播放取 video data-src / m3u8"
   },
-
   {
     "name": "📺汤头条",
     "api": "https://cyb.ttt5.best",
@@ -4461,7 +4460,7 @@
     },
     "_note": "备用域名 www.zukong8.com；分块代理完整能力见 zu45.js"
   },
- {
+  {
     "name": "📺全能短剧",
     "api": "https://www.semtong.com",
     "type": 2,
@@ -4544,7 +4543,7 @@
     },
     "_note": "海洋CMS。播放页优先 var now，完整版见全能短剧.js"
   },
- {
+  {
     "name": "📺短剧巴士",
     "api": "https://www.duanju84.com",
     "type": 2,
@@ -4608,7 +4607,7 @@
     },
     "_note": "规则简化版，完整多线路+筛选见短剧巴士.js"
   },
-{
+  {
     "name": "📺55短剧",
     "api": "https://www.duanju55.com",
     "type": 2,
@@ -4712,9 +4711,7 @@
     },
     "_note": "规则版。播放页 player_xxxx 直链更稳，完整版见原PY"
   },
-
-
-   {
+  {
     "name": "📺EPORNER",
     "api": "https://www.eporner.com",
     "type": 2,
@@ -4833,5 +4830,367 @@
     },
     "_js": "EPORNER.js",
     "_note": "匿名最高约720p；更高画质需登录 Cookie，完整类别/女优两级见 EPORNER.js"
+  },
+  {
+    "name": "📺杏色吧",
+    "api": "https://xingseba7.mom",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13; SM-S9080) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+      "Referer": "https://xingseba7.mom/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "日韩无码",
+        "url": "/index.php/vod/type/id/151.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/151.html"
+      },
+      {
+        "name": "国产主播",
+        "url": "/index.php/vod/type/id/152.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/152.html"
+      },
+      {
+        "name": "成人动漫",
+        "url": "/index.php/vod/type/id/155.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/155.html"
+      },
+      {
+        "name": "制服诱惑",
+        "url": "/index.php/vod/type/id/160.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/160.html"
+      },
+      {
+        "name": "AV明星",
+        "url": "/index.php/vod/type/id/162.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/162.html"
+      },
+      {
+        "name": "自慰系列",
+        "url": "/index.php/vod/type/id/167.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/167.html"
+      },
+      {
+        "name": "教师学生",
+        "url": "/index.php/vod/type/id/168.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/168.html"
+      },
+      {
+        "name": "SM调教",
+        "url": "/index.php/vod/type/id/181.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/181.html"
+      },
+      {
+        "name": "日韩精品",
+        "url": "/index.php/vod/type/id/153.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/153.html"
+      },
+      {
+        "name": "自拍偷拍",
+        "url": "/index.php/vod/type/id/156.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/156.html"
+      },
+      {
+        "name": "口交视频",
+        "url": "/index.php/vod/type/id/166.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/166.html"
+      },
+      {
+        "name": "国产传媒",
+        "url": "/index.php/vod/type/id/179.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/179.html"
+      },
+      {
+        "name": "学生空姐",
+        "url": "/index.php/vod/type/id/184.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/184.html"
+      },
+      {
+        "name": "偷情少妇",
+        "url": "/index.php/vod/type/id/186.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/186.html"
+      },
+      {
+        "name": "欧美劲爆",
+        "url": "/index.php/vod/type/id/154.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/154.html"
+      },
+      {
+        "name": "伦理影片",
+        "url": "/index.php/vod/type/id/157.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/157.html"
+      },
+      {
+        "name": "中文字幕",
+        "url": "/index.php/vod/type/id/158.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/158.html"
+      },
+      {
+        "name": "人妻系列",
+        "url": "/index.php/vod/type/id/159.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/159.html"
+      },
+      {
+        "name": "AI换脸",
+        "url": "/index.php/vod/type/id/170.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/170.html"
+      },
+      {
+        "name": "吃瓜黑料",
+        "url": "/index.php/vod/type/id/172.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/172.html"
+      },
+      {
+        "name": "酒店探花",
+        "url": "/index.php/vod/type/id/173.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/173.html"
+      },
+      {
+        "name": "直播裸聊",
+        "url": "/index.php/vod/type/id/174.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/174.html"
+      },
+      {
+        "name": "熟女少妇",
+        "url": "/index.php/vod/type/id/177.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/177.html"
+      },
+      {
+        "name": "撸管必看",
+        "url": "/index.php/vod/type/id/185.html?page={{page}}",
+        "url2": "/index.php/vod/type/id/185.html"
+      }
+    ],
+    "list": {
+      "list": "article.gclm-card, a.gclm-card-link",
+      "name": "h2@text||img@alt||title||text",
+      "tips": "",
+      "coverUrl": "img@src||img@data-src||data-original||src",
+      "detailUrl": "a.gclm-card-link@href||href"
+    },
+    "search": {
+      "url": "/index.php/vod/search.html?wd={{key}}",
+      "list": "article.gclm-card, a.gclm-card-link",
+      "name": "h2@text||img@alt||title||text",
+      "tips": "",
+      "coverUrl": "img@src||img@data-src||src",
+      "detailUrl": "a.gclm-card-link@href||href"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "div.gclm-playline a[href*='/vod/play/'], a[href*='/vod/play/id/']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "toc": {
+      "list": "div.gclm-playline a[href*='/vod/play/'], a[href*='/vod/play/id/']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "_note": "MacCMS。播放页 player_aaaa 直链，完整JS见 杏色吧.js"
+  },
+  {
+    "name": "📺天美影院",
+    "api": "https://www.tianmei.one",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13; SM-S9080) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+      "Referer": "https://www.tianmei.one/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "麻豆视频",
+        "url": "/index.php/vod/type/id/1/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/1.html"
+      },
+      {
+        "name": "91制片厂",
+        "url": "/index.php/vod/type/id/2/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/2.html"
+      },
+      {
+        "name": "天美影院",
+        "url": "/index.php/vod/type/id/3/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/3.html"
+      },
+      {
+        "name": "蜜桃传媒",
+        "url": "/index.php/vod/type/id/4/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/4.html"
+      },
+      {
+        "name": "皇家华人",
+        "url": "/index.php/vod/type/id/5/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/5.html"
+      },
+      {
+        "name": "星空传媒",
+        "url": "/index.php/vod/type/id/6/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/6.html"
+      },
+      {
+        "name": "精东影业",
+        "url": "/index.php/vod/type/id/7/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/7.html"
+      },
+      {
+        "name": "性视界传媒",
+        "url": "/index.php/vod/type/id/8/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/8.html"
+      },
+      {
+        "name": "草莓原创",
+        "url": "/index.php/vod/type/id/9/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/9.html"
+      },
+      {
+        "name": "萝莉社",
+        "url": "/index.php/vod/type/id/10/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/10.html"
+      },
+      {
+        "name": "兔子先生",
+        "url": "/index.php/vod/type/id/11/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/11.html"
+      },
+      {
+        "name": "杏吧原创",
+        "url": "/index.php/vod/type/id/12/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/12.html"
+      },
+      {
+        "name": "HongKongDoll",
+        "url": "/index.php/vod/type/id/13/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/13.html"
+      },
+      {
+        "name": "糖心Vlog",
+        "url": "/index.php/vod/type/id/14/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/14.html"
+      },
+      {
+        "name": "猛料原创",
+        "url": "/index.php/vod/type/id/15/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/15.html"
+      },
+      {
+        "name": "其它传媒",
+        "url": "/index.php/vod/type/id/16/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/16.html"
+      },
+      {
+        "name": "SA国际传媒",
+        "url": "/index.php/vod/type/id/17/page/{{page}}.html",
+        "url2": "/index.php/vod/type/id/17.html"
+      }
+    ],
+    "list": {
+      "list": "div.box-item, a.item-link",
+      "name": "a.item-link@title||img@alt||title||text",
+      "tips": "span@text||.pic-text@text",
+      "coverUrl": "img@src||img@data-src||data-original||src",
+      "detailUrl": "a.item-link@href||href"
+    },
+    "search": {
+      "url": "/index.php/vod/search/wd/{{key}}.html",
+      "list": "div.box-item, a.item-link",
+      "name": "a.item-link@title||img@alt||title||text",
+      "tips": "span@text",
+      "coverUrl": "img@src||data-original||src",
+      "detailUrl": "a.item-link@href||href"
+    },
+    "detail": {
+      "meta": "title@text||h1@text"
+    },
+    "play": {
+      "list": "a[href*='/vod/play/id/']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a[href*='/vod/play/id/']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "_note": "备用域名 www.94hs.me / www.94mt.me。播放页 player_aaaa，完整JS见 天美影院.js"
+  },
+  {
+    "name": "📺咕噜电影",
+    "api": "https://kekegui.xyz",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "Referer": "https://kekegui.xyz/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "电影",
+        "url": "/index.php?s=/vod-show-id-1-p-{{page}}.html",
+        "url2": "/index.php?s=/vod-show-id-1.html"
+      },
+      {
+        "name": "电视剧",
+        "url": "/index.php?s=/vod-show-id-2-p-{{page}}.html",
+        "url2": "/index.php?s=/vod-show-id-2.html"
+      },
+      {
+        "name": "动漫",
+        "url": "/index.php?s=/vod-show-id-3-p-{{page}}.html",
+        "url2": "/index.php?s=/vod-show-id-3.html"
+      },
+      {
+        "name": "综艺",
+        "url": "/index.php?s=/vod-show-id-4-p-{{page}}.html",
+        "url2": "/index.php?s=/vod-show-id-4.html"
+      },
+      {
+        "name": "短剧",
+        "url": "/index.php?s=/vod-show-id-10-p-{{page}}.html",
+        "url2": "/index.php?s=/vod-show-id-10.html"
+      }
+    ],
+    "list": {
+      "list": "li.vbox, a.vbox_t",
+      "name": "title||h4 a@text||a@title||text",
+      "tips": "span@text||.vbox_t span@text",
+      "coverUrl": "style||data-original||img@src||src",
+      "detailUrl": "a.vbox_t@href||href"
+    },
+    "search": {
+      "url": "/index.php?s=vod-search&wd={{key}}",
+      "list": "li.vbox, a.vbox_t, a[href*='vod-read-id']",
+      "name": "title||h4 a@text||a@title||text",
+      "tips": "span@text",
+      "coverUrl": "style||data-original||img@src||src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "a[href*='vod-play-id'], .list_block a, .tabs_block a",
+      "name": "text||title",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a[href*='vod-play-id'], .list_block a",
+      "name": "text||title",
+      "url": "href"
+    },
+    "_note": "原域 guludyw.com 已跳转 kekegui.xyz。封面在 style background-image；播放页 iframe mu= base64。完整JS见 咕噜电影.js"
   }
 ]
