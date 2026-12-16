@@ -4448,6 +4448,165 @@
     },
     "_note": "镜像可能轮换；播放取页面 rawUrl 明文 m3u8"
   },
+ {
+    "name": "📺百万视频网",
+    "api": "https://7hs.bwsp.fun",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "Referer": "https://7hs.bwsp.fun/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "最新",
+        "url": "/?page={{page}}",
+        "url2": "/"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/voddetail/'], a[href*='/detail/'], a[href*='/vd/'], a[href*='/video/'], a[href*='/play/']",
+      "name": "img@alt||title||text",
+      "tips": ".pic-text@text||.badge@text",
+      "coverUrl": "img@data-src||img@data-original||img@src||src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/vodsearch/{{key}}----------1---.html",
+      "list": "a[href*='/voddetail/'], a[href*='/detail/'], a[href*='/vd/']",
+      "name": "img@alt||title||text",
+      "tips": ".pic-text@text",
+      "coverUrl": "img@data-src||img@data-original||img@src||src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "title@text||h1@text||og:image"
+    },
+    "play": {
+      "list": "a[href*='/vodplay/'], a[href*='/play/']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a[href*='/vodplay/'], a[href*='/play/']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "_note": "成人源；域名会轮换"
+  },
+  {
+    "name": "📺奇迹人生",
+    "api": "https://qjrs4.xyz",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://qjrs4.xyz/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "国产精品",
+        "url": "/?m=vod-type-id-16-pg-{{page}}.html",
+        "url2": "/?m=vod-type-id-16.html"
+      },
+      {
+        "name": "日韩精品",
+        "url": "/?m=vod-type-id-17-pg-{{page}}.html",
+        "url2": "/?m=vod-type-id-17.html"
+      },
+      {
+        "name": "自拍偷拍",
+        "url": "/?m=vod-type-id-18-pg-{{page}}.html",
+        "url2": "/?m=vod-type-id-18.html"
+      },
+      {
+        "name": "日韩无码",
+        "url": "/?m=vod-type-id-19-pg-{{page}}.html",
+        "url2": "/?m=vod-type-id-19.html"
+      },
+      {
+        "name": "欧美精品",
+        "url": "/?m=vod-type-id-20-pg-{{page}}.html",
+        "url2": "/?m=vod-type-id-20.html"
+      },
+      {
+        "name": "动漫精品",
+        "url": "/?m=vod-type-id-21-pg-{{page}}.html",
+        "url2": "/?m=vod-type-id-21.html"
+      },
+      {
+        "name": "中文字幕",
+        "url": "/?m=vod-type-id-22-pg-{{page}}.html",
+        "url2": "/?m=vod-type-id-22.html"
+      },
+      {
+        "name": "人妻系列",
+        "url": "/?m=vod-type-id-23-pg-{{page}}.html",
+        "url2": "/?m=vod-type-id-23.html"
+      },
+      {
+        "name": "伦理影片",
+        "url": "/?m=vod-type-id-24-pg-{{page}}.html",
+        "url2": "/?m=vod-type-id-24.html"
+      },
+      {
+        "name": "制服诱惑",
+        "url": "/?m=vod-type-id-25-pg-{{page}}.html",
+        "url2": "/?m=vod-type-id-25.html"
+      },
+      {
+        "name": "精品探花",
+        "url": "/?m=vod-type-id-34-pg-{{page}}.html",
+        "url2": "/?m=vod-type-id-34.html"
+      },
+      {
+        "name": "精品网红",
+        "url": "/?m=vod-type-id-35-pg-{{page}}.html",
+        "url2": "/?m=vod-type-id-35.html"
+      },
+      {
+        "name": "国产传媒",
+        "url": "/?m=vod-type-id-38-pg-{{page}}.html",
+        "url2": "/?m=vod-type-id-38.html"
+      }
+    ],
+    "list": {
+      "list": "a.video-pic, .video-pic, a[href*='vod-detail-id']",
+      "name": "h5 a@title||title||img@alt||text",
+      "tips": "span@text||.font-size@text",
+      "coverUrl": "data-original||img@data-original||img@src||src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/?m=vod-search-pg-1-wd-{{key}}.html",
+      "list": "a.video-pic, a[href*='vod-detail-id']",
+      "name": "h5 a@title||title||img@alt||text",
+      "tips": "span@text",
+      "coverUrl": "data-original||img@data-original||img@src||src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h3 a@text||h1@text||title@text||.intro@text"
+    },
+    "play": {
+      "list": "a[href*='vod-play-id'], .play-btn a, a.btn",
+      "name": "text||title",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a[href*='vod-play-id']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "_note": "MacCMS ?m= 形态。播放页 mac_url=unescape 直链；完整逻辑见 奇迹人生.js"
+  },
+
   {
     "name": "📺zu45足控",
     "api": "https://zu45.com",
