@@ -3868,7 +3868,7 @@
       "url": "$.url"
     }
   },
-{
+  {
     "name": "📺大米爱剧",
     "api": "https://amj37.com",
     "type": 2,
@@ -3942,7 +3942,6 @@
       "url": "href"
     }
   },
-
   {
     "name": "📺金牌影院",
     "api": "https://www.lwdys.com",
@@ -4448,7 +4447,7 @@
     },
     "_note": "镜像可能轮换；播放取页面 rawUrl 明文 m3u8"
   },
- {
+  {
     "name": "📺百万视频网",
     "api": "https://7hs.bwsp.fun",
     "type": 2,
@@ -4606,7 +4605,6 @@
     },
     "_note": "MacCMS ?m= 形态。播放页 mac_url=unescape 直链；完整逻辑见 奇迹人生.js"
   },
-
   {
     "name": "📺zu45足控",
     "api": "https://zu45.com",
@@ -5426,5 +5424,315 @@
       "url": "href"
     },
     "_note": "原域 guludyw.com 已跳转 kekegui.xyz。封面在 style background-image；播放页 iframe mu= base64。完整JS见 咕噜电影.js"
+  },
+  {
+    "name": "📺剧迷",
+    "api": "https://www.gi-my.com",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "Referer": "https://www.gi-my.com/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "电影",
+        "url": "/vodtype/1-{{page}}.html",
+        "url2": "/vodtype/1.html"
+      },
+      {
+        "name": "电视剧",
+        "url": "/vodtype/2-{{page}}.html",
+        "url2": "/vodtype/2.html"
+      },
+      {
+        "name": "综艺",
+        "url": "/vodtype/3-{{page}}.html",
+        "url2": "/vodtype/3.html"
+      },
+      {
+        "name": "动漫",
+        "url": "/vodtype/4-{{page}}.html",
+        "url2": "/vodtype/4.html"
+      },
+      {
+        "name": "短剧",
+        "url": "/vodtype/5-{{page}}.html",
+        "url2": "/vodtype/5.html"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/voddetail/']",
+      "name": "img@alt||p.text-base@text||title||text",
+      "tips": "p.text-sm@text||.text-white\\/60@text",
+      "coverUrl": "img@data-original||img@src||data-original||src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/vodsearch/{{key}}----------1---.html",
+      "list": "a[href*='/voddetail/']",
+      "name": "img@alt||title||text",
+      "tips": "",
+      "coverUrl": "img@data-original||img@src||src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||title@text"
+    },
+    "play": {
+      "list": "a.episode-link, a[href*='/vodplay/']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a.episode-link, a[href*='/vodplay/']",
+      "name": "text||title",
+      "url": "href"
+    },
+    "_js": "剧迷.js",
+    "_note": "播放经 /jiexi/ 取 vkey 更稳，纯JSON仅能拿到播放页；完整见 剧迷.js"
+  },
+  {
+    "name": "📺爱小草",
+    "api": "https://www.axcao.rest",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "Referer": "https://www.axcao.rest/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "最新",
+        "url": "/?page={{page}}",
+        "url2": "/"
+      },
+      {
+        "name": "电影",
+        "url": "/vodtype/1-{{page}}.html",
+        "url2": "/vodtype/1.html"
+      },
+      {
+        "name": "剧集",
+        "url": "/vodtype/2-{{page}}.html",
+        "url2": "/vodtype/2.html"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/voddetail/'], a[href*='/detail/'], a[href*='/vd/'], .module-item, .stui-vodlist__thumb, .myui-vodlist__thumb",
+      "name": "title||img@alt||.title@text||text",
+      "tips": ".pic-text@text||.module-item-note@text||.text-right@text",
+      "coverUrl": "data-original||data-src||img@data-original||img@src||src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/vodsearch/{{key}}----------1---.html",
+      "list": "a[href*='/voddetail/'], a[href*='/detail/'], .module-item, .stui-vodlist__thumb",
+      "name": "title||img@alt||.title@text||text",
+      "tips": ".pic-text@text||.module-item-note@text",
+      "coverUrl": "data-original||data-src||img@src||src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||.stui-content__detail@html||.module-info-introduction@html||title@text"
+    },
+    "play": {
+      "list": "a[href*='/vodplay/'], a[href*='/play/'], .stui-content__playlist a, .module-play-list a, .episode-link",
+      "name": "text||title||span@text",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a[href*='/vodplay/'], a[href*='/play/'], .stui-content__playlist a, .module-play-list a, .episode-link",
+      "name": "text||title||span@text",
+      "url": "href"
+    },
+    "_js": "爱小草.js",
+    "_note": "纯JSON MacCMS；播放页 player_aaaa/嗅探，复杂逻辑见对应 JS"
+  },
+  {
+    "name": "📺爱情动作",
+    "api": "https://jiuza.lol",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "Referer": "https://jiuza.lol/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "最新",
+        "url": "/?page={{page}}",
+        "url2": "/"
+      },
+      {
+        "name": "电影",
+        "url": "/vodtype/1-{{page}}.html",
+        "url2": "/vodtype/1.html"
+      },
+      {
+        "name": "剧集",
+        "url": "/vodtype/2-{{page}}.html",
+        "url2": "/vodtype/2.html"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/voddetail/'], a[href*='/detail/'], a[href*='/vd/'], .module-item, .stui-vodlist__thumb, .myui-vodlist__thumb",
+      "name": "title||img@alt||.title@text||text",
+      "tips": ".pic-text@text||.module-item-note@text||.text-right@text",
+      "coverUrl": "data-original||data-src||img@data-original||img@src||src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/vodsearch/{{key}}----------1---.html",
+      "list": "a[href*='/voddetail/'], a[href*='/detail/'], .module-item, .stui-vodlist__thumb",
+      "name": "title||img@alt||.title@text||text",
+      "tips": ".pic-text@text||.module-item-note@text",
+      "coverUrl": "data-original||data-src||img@src||src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||.stui-content__detail@html||.module-info-introduction@html||title@text"
+    },
+    "play": {
+      "list": "a[href*='/vodplay/'], a[href*='/play/'], .stui-content__playlist a, .module-play-list a, .episode-link",
+      "name": "text||title||span@text",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a[href*='/vodplay/'], a[href*='/play/'], .stui-content__playlist a, .module-play-list a, .episode-link",
+      "name": "text||title||span@text",
+      "url": "href"
+    },
+    "_js": "爱情动作.js",
+    "_note": "纯JSON MacCMS；播放页 player_aaaa/嗅探，复杂逻辑见对应 JS"
+  },
+  {
+    "name": "📺爱的秘密",
+    "api": "https://www100.cfd",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "Referer": "https://www100.cfd/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "最新",
+        "url": "/?page={{page}}",
+        "url2": "/"
+      },
+      {
+        "name": "电影",
+        "url": "/vodtype/1-{{page}}.html",
+        "url2": "/vodtype/1.html"
+      },
+      {
+        "name": "剧集",
+        "url": "/vodtype/2-{{page}}.html",
+        "url2": "/vodtype/2.html"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/voddetail/'], a[href*='/detail/'], a[href*='/vd/'], .module-item, .stui-vodlist__thumb, .myui-vodlist__thumb",
+      "name": "title||img@alt||.title@text||text",
+      "tips": ".pic-text@text||.module-item-note@text||.text-right@text",
+      "coverUrl": "data-original||data-src||img@data-original||img@src||src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/vodsearch/{{key}}----------1---.html",
+      "list": "a[href*='/voddetail/'], a[href*='/detail/'], .module-item, .stui-vodlist__thumb",
+      "name": "title||img@alt||.title@text||text",
+      "tips": ".pic-text@text||.module-item-note@text",
+      "coverUrl": "data-original||data-src||img@src||src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||.stui-content__detail@html||.module-info-introduction@html||title@text"
+    },
+    "play": {
+      "list": "a[href*='/vodplay/'], a[href*='/play/'], .stui-content__playlist a, .module-play-list a, .episode-link",
+      "name": "text||title||span@text",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a[href*='/vodplay/'], a[href*='/play/'], .stui-content__playlist a, .module-play-list a, .episode-link",
+      "name": "text||title||span@text",
+      "url": "href"
+    },
+    "_js": "爱的秘密.js",
+    "_note": "纯JSON MacCMS；播放页 player_aaaa/嗅探，复杂逻辑见对应 JS"
+  },
+  {
+    "name": "📺白虎校花",
+    "api": "https://bhxh6.life",
+    "type": 2,
+    "searchable": true,
+    "removeReferer": false,
+    "header": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36",
+      "Referer": "https://bhxh6.life/",
+      "Accept-Language": "zh-CN,zh;q=0.9",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    },
+    "categories": [
+      {
+        "name": "最新",
+        "url": "/?page={{page}}",
+        "url2": "/"
+      },
+      {
+        "name": "电影",
+        "url": "/vodtype/1-{{page}}.html",
+        "url2": "/vodtype/1.html"
+      },
+      {
+        "name": "剧集",
+        "url": "/vodtype/2-{{page}}.html",
+        "url2": "/vodtype/2.html"
+      }
+    ],
+    "list": {
+      "list": "a[href*='/voddetail/'], a[href*='/detail/'], a[href*='/vd/'], .module-item, .stui-vodlist__thumb, .myui-vodlist__thumb",
+      "name": "title||img@alt||.title@text||text",
+      "tips": ".pic-text@text||.module-item-note@text||.text-right@text",
+      "coverUrl": "data-original||data-src||img@data-original||img@src||src",
+      "detailUrl": "href"
+    },
+    "search": {
+      "url": "/vodsearch/{{key}}----------1---.html",
+      "list": "a[href*='/voddetail/'], a[href*='/detail/'], .module-item, .stui-vodlist__thumb",
+      "name": "title||img@alt||.title@text||text",
+      "tips": ".pic-text@text||.module-item-note@text",
+      "coverUrl": "data-original||data-src||img@src||src",
+      "detailUrl": "href"
+    },
+    "detail": {
+      "meta": "h1@text||.stui-content__detail@html||.module-info-introduction@html||title@text"
+    },
+    "play": {
+      "list": "a[href*='/vodplay/'], a[href*='/play/'], .stui-content__playlist a, .module-play-list a, .episode-link",
+      "name": "text||title||span@text",
+      "url": "href"
+    },
+    "toc": {
+      "list": "a[href*='/vodplay/'], a[href*='/play/'], .stui-content__playlist a, .module-play-list a, .episode-link",
+      "name": "text||title||span@text",
+      "url": "href"
+    },
+    "_js": "白虎校花.js",
+    "_note": "纯JSON MacCMS；播放页 player_aaaa/嗅探，复杂逻辑见对应 JS"
   }
 ]
